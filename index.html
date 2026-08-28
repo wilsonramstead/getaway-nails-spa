@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- DEMO SITE — built by Wilson Innovations. The noindex tag below keeps this page out of Google
+     while it is still a demo. REMOVE THE NEXT LINE when this site goes live for the business. -->
+<meta name="robots" content="noindex, nofollow">
+
+<title>Getaway Nails Spa — Nail Spa in Englewood, FL</title>
+<meta name="description" content="Getaway Nails Spa on Placida Road in Englewood, Florida. Ricki's nail spa for manicures, pedicures, gel and nail art. 4.9 stars from 92 Google reviews. Call or text (941) 830-8021.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Getaway Nails Spa">
+<meta property="og:title" content="Getaway Nails Spa — Nail Spa in Englewood, FL">
+<meta property="og:description" content="Ricki's nail spa on Placida Road in Englewood, Florida. Manicures, pedicures, gel and nail art. 4.9 stars from 92 Google reviews.">
+<meta property="og:url" content="https://wilsoninnovations.net/getaway-nails-spa/">
+<meta property="og:image" content="https://wilsoninnovations.net/getaway-nails-spa/img/og-getaway-nails-spa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Getaway Nails Spa — Nail Spa in Englewood, FL">
+<meta name="twitter:description" content="Ricki's nail spa on Placida Road in Englewood, Florida. 4.9 stars from 92 Google reviews.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/getaway-nails-spa/img/og-getaway-nails-spa.jpg">
+<meta name="theme-color" content="#F9F4E9">
+<link rel="canonical" href="https://wilsoninnovations.net/getaway-nails-spa/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Risque&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
+
+<style>
+:root{
+  /* GETAWAY NAILS SPA — "seafoam & sand": a warm sand canvas, seafoam water,
+     one soft coral for the sunset edge. Beach-escape, per the name. */
+  --sand:#F9F4E9;
+  --sand-2:#F2E9D6;
+  --sand-3:#FCF9F2;
+  --foam-veil:#E4F1EA;
+
+  --ink:#22302B;
+  --ink-2:#4C5B54;
+  --ink-3:#57665F;
+
+  --foam-deep:#0B5F4F;
+  --foam-text:#0F6B58;
+  --foam-mid:#1F8F76;
+  --foam:#3FB99B;
+  --foam-hi:#8AE0C9;
+
+  --coral-deep:#A34428;
+  --coral:#E8836C;
+  --coral-hi:#F5B5A3;
+
+  --line:rgba(11,95,79,.17);
+  --line-2:rgba(34,48,43,.11);
+  --glass:rgba(255,255,255,.74);
+  --glass-2:rgba(255,255,255,.56);
+  --shadow:0 16px 40px -24px rgba(20,72,60,.40);
+  --shadow-lg:0 30px 72px -36px rgba(20,72,60,.46);
+  --r:16px;
+  --r-lg:26px;
+  --wrap:1140px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --display:"Risque",Georgia,"Times New Roman",serif;
+  --body:"Karla","Helvetica Neue",Arial,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  background:var(--sand);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.62;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+/* base image rule — height:auto is load-bearing: the width/height attributes on
+   the tags below would otherwise override aspect-ratio and stretch the galleries. */
+img{max-width:100%;height:auto;display:block}
+a{color:var(--foam-text)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0;letter-spacing:0}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+ul{margin:0;padding:0;list-style:none}
+
+/* ============ GLOW SIGNATURE 1 — aurora blobs on a sand canvas ============ */
+.aurora{position:fixed;inset:-14%;z-index:0;pointer-events:none;overflow:hidden;mix-blend-mode:multiply}
+.blob{position:absolute;border-radius:50%;filter:blur(76px);opacity:.9;will-change:transform}
+.b1{width:64vw;height:64vw;min-width:430px;min-height:430px;left:-16vw;top:-10vw;
+  background:radial-gradient(circle at 50% 50%, #C6E8DC 0%, #E2F2EB 46%, rgba(255,255,255,0) 72%);
+  animation:driftA 38s ease-in-out infinite}
+.b2{width:58vw;height:58vw;min-width:390px;min-height:390px;right:-14vw;top:6vh;
+  background:radial-gradient(circle at 50% 50%, #F6E6C6 0%, #FBF2DF 47%, rgba(255,255,255,0) 73%);
+  animation:driftB 46s ease-in-out infinite}
+.b3{width:60vw;height:60vw;min-width:390px;min-height:390px;left:6vw;top:54vh;
+  background:radial-gradient(circle at 50% 50%, #FADDD0 0%, #FDEDE6 48%, rgba(255,255,255,0) 74%);
+  animation:driftC 42s ease-in-out infinite}
+.b4{width:50vw;height:50vw;min-width:330px;min-height:330px;right:-8vw;top:82vh;
+  background:radial-gradient(circle at 50% 50%, #D3EDE3 0%, #EBF6F1 47%, rgba(255,255,255,0) 73%);
+  animation:driftA 50s ease-in-out infinite reverse}
+@keyframes driftA{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(6vw,5vh,0) scale(1.13)}}
+@keyframes driftB{0%,100%{transform:translate3d(0,0,0) scale(1.05)}50%{transform:translate3d(-7vw,6vh,0) scale(.93)}}
+@keyframes driftC{0%,100%{transform:translate3d(0,0,0) scale(.97)}50%{transform:translate3d(5vw,-6vh,0) scale(1.11)}}
+@media (max-width:700px){.blob{filter:blur(58px);animation:none}.b3,.b4{display:none}}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}}
+
+/* ============ GLOW SIGNATURE 2 — film grain ============ */
+.grain{
+  position:fixed;inset:0;z-index:60;pointer-events:none;mix-blend-mode:multiply;opacity:.30;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.84' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+}
+
+/* ============ GLOW SIGNATURE 3 — gradient text (every stop AA on sand) ============ */
+.grad{
+  color:var(--foam-deep);
+  background:linear-gradient(98deg,#0B5F4F 0%,#6E6A38 52%,#A34428 100%);
+  -webkit-background-clip:text;background-clip:text;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .grad{-webkit-text-fill-color:transparent}
+}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px;position:relative;z-index:1}
+section{position:relative;z-index:1}
+
+/* ============ header ============ */
+.site-header{position:relative;z-index:40;border-bottom:1px solid var(--line-2);
+  background:rgba(249,244,233,.84);backdrop-filter:blur(12px) saturate(140%);-webkit-backdrop-filter:blur(12px) saturate(140%)}
+.header-in{width:100%;max-width:var(--wrap);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-width:0;min-height:44px}
+.mark{flex:0 0 auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--display);font-size:1.3rem;line-height:1;color:#fff;
+  background:linear-gradient(135deg,#0B5F4F 0%,#1F8F76 52%,#A34428 100%);
+  box-shadow:0 8px 18px -10px rgba(11,95,79,.85)}
+.brand-txt{min-width:0}
+.brand-name{display:block;font-family:var(--display);font-size:1.2rem;line-height:1.12;
+  letter-spacing:.005em;overflow-wrap:break-word}
+.brand-sub{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.header-cta{flex:0 0 auto;margin-left:auto;display:inline-flex;align-items:center;gap:8px;
+  min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;color:#fff;font-weight:700;
+  font-size:.95rem;background:linear-gradient(120deg,#0B5F4F 0%,#127A63 46%,#A34428 100%);
+  box-shadow:0 10px 24px -14px rgba(11,95,79,.95);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(11,95,79,1)}
+.header-cta svg{width:17px;height:17px;fill:currentColor;flex:0 0 auto}
+@media (max-width:600px){
+  .header-cta{padding:0;width:44px;justify-content:center}
+  .header-cta .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .brand-name{font-size:1.04rem}
+  .mark{width:36px;height:36px;font-size:1.16rem}
+}
+
+/* ============ buttons ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+  padding:0 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:1.02rem;
+  position:relative;overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn svg{width:19px;height:19px;fill:currentColor;flex:0 0 auto}
+.btn-primary{color:#fff;background:linear-gradient(120deg,#0B5F4F 0%,#127A63 46%,#A34428 100%);
+  box-shadow:0 18px 34px -18px rgba(11,95,79,.95)}
+.btn-primary::after{content:"";position:absolute;top:0;left:-60%;width:38%;height:100%;
+  background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.5),rgba(255,255,255,0));
+  transform:skewX(-18deg);transition:left .6s var(--ease)}
+.btn-primary:hover::after{left:120%}
+.btn-primary:hover,.btn-ghost:hover{transform:translateY(-2px)}
+.btn-ghost{color:var(--foam-text);background:var(--glass);border:1px solid var(--line);
+  box-shadow:var(--shadow);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+@media (prefers-reduced-motion:reduce){
+  .btn,.header-cta{transition:none}
+  .btn-primary::after{display:none}
+  .btn:hover,.header-cta:hover{transform:none}
+}
+
+/* ============ shared bits ============ */
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.73rem;font-weight:700;
+  letter-spacing:.19em;text-transform:uppercase;color:var(--coral-deep);margin:0 0 18px}
+.eyebrow .dot{width:22px;height:1px;background:linear-gradient(90deg,var(--foam-deep),var(--coral-deep));display:block}
+.sec{padding-top:clamp(64px,8vw,104px);padding-bottom:clamp(64px,8vw,104px);
+  padding-left:0;padding-right:0}
+.sec-tint{background:linear-gradient(180deg,rgba(242,233,214,0) 0%,rgba(242,233,214,.8) 22%,rgba(242,233,214,.8) 78%,rgba(242,233,214,0) 100%);
+  border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.sec-head{max-width:660px;margin:0 auto clamp(34px,4.4vw,54px);text-align:center}
+.sec-head h2{font-size:clamp(1.9rem,4.4vw,3rem)}
+.sec-head p{margin-top:14px;color:var(--ink-2);font-size:1.05rem}
+/* GLOW SIGNATURE 4 — glass cards */
+.glass{background:var(--glass);border:1px solid var(--line-2);border-radius:var(--r-lg);
+  box-shadow:var(--shadow);backdrop-filter:blur(10px) saturate(140%);-webkit-backdrop-filter:blur(10px) saturate(140%)}
+
+/* ============ hero ============ */
+.hero{padding-top:clamp(34px,4.6vw,56px);padding-bottom:clamp(48px,6vw,72px);
+  padding-left:0;padding-right:0;min-height:clamp(540px,84vh,780px);
+  display:flex;flex-direction:column;justify-content:center}
+.hero-body{text-align:center;max-width:820px;margin:0 auto}
+.hero h1{font-size:clamp(2.1rem,7.2vw,4.1rem)}
+.hero h1 .grad{display:block}
+.hero-lede{margin:20px auto 0;max-width:620px;color:var(--ink-2);font-size:clamp(1.02rem,1.5vw,1.16rem)}
+.hero-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:13px;justify-content:center}
+.hero-chip{margin:26px auto 0;display:inline-flex;align-items:center;gap:14px;
+  padding:11px 20px;border-radius:999px;background:var(--glass);border:1px solid var(--line);
+  box-shadow:var(--shadow);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hero-chip .num{font-family:var(--display);font-size:1.7rem;line-height:1;color:var(--foam-deep)}
+.hero-chip .stars{color:var(--coral);letter-spacing:.13em;font-size:.95rem;display:block;line-height:1.2}
+.hero-chip .meta{display:block;font-size:.82rem;color:var(--ink-2);line-height:1.35}
+
+.hero-strip{margin-top:clamp(38px,5vw,58px);display:grid;gap:16px;
+  grid-template-columns:repeat(3,1fr);align-items:end}
+.shot{position:relative;overflow:hidden;border-radius:var(--r-lg);
+  border:1px solid rgba(255,255,255,.8);box-shadow:var(--shadow-lg);background:var(--sand-2)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:transform .8s var(--ease)}
+/* per-photo crop focus — keeps the nails in frame, not the knuckles */
+.fp-palm img{object-position:50% 58%}
+.fp-wave img{object-position:50% 44%}
+.fp-daisy img{object-position:48% 52%}
+.fp-feet img{object-position:50% 46%}
+.shot:hover img{transform:scale(1.05)}
+.hero-strip .s1{aspect-ratio:3/4}
+.hero-strip .s2{aspect-ratio:4/5;transform:translateY(-22px)}
+.hero-strip .s3{aspect-ratio:3/4}
+@media (max-width:760px){
+  .hero-strip{grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+  .hero-strip .s2{grid-column:1 / -1;order:-1;transform:none;aspect-ratio:5/4}
+}
+@media (prefers-reduced-motion:reduce){.shot img{transition:none}.shot:hover img{transform:none}}
+
+/* ============ facts ============ */
+.facts{margin-top:clamp(38px,5vw,56px);display:grid;gap:14px;
+  grid-template-columns:repeat(auto-fit,minmax(232px,1fr))}
+.fact{padding:20px 22px;border-radius:var(--r)}
+.fact .k{font-family:var(--display);font-size:1.2rem;color:var(--foam-deep);line-height:1.18}
+.fact .v{margin-top:6px;font-size:.94rem;color:var(--ink-2);line-height:1.5}
+
+/* ============ the getaway ============ */
+.escape-grid{display:grid;gap:clamp(26px,3.6vw,46px);grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);
+  align-items:center}
+@media (max-width:900px){.escape-grid{grid-template-columns:1fr}}
+.escape-media{position:relative;overflow:hidden;border-radius:var(--r-lg);
+  border:1px solid rgba(255,255,255,.8);box-shadow:var(--shadow-lg);background:var(--sand-2);
+  aspect-ratio:4/5}
+.escape-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+@media (max-width:900px){.escape-media{aspect-ratio:4/3}.escape-media img{object-position:50% 34%}}
+.escape-list{display:grid;gap:14px}
+.escape-card{padding:22px 24px;border-radius:var(--r);position:relative;overflow:hidden;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.escape-card::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;
+  background:linear-gradient(90deg,var(--foam-deep),var(--coral-deep),rgba(255,255,255,0))}
+.escape-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.escape-card h3{font-size:1.32rem;color:var(--ink)}
+.escape-card p{margin-top:7px;color:var(--ink-2);font-size:.98rem}
+@media (prefers-reduced-motion:reduce){.escape-card{transition:none}.escape-card:hover{transform:none}}
+
+/* ============ gallery ============ */
+.gal{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:14px}}
+.gal figure{margin:0}
+.gal .shot{aspect-ratio:3/4}
+.gal figcaption{margin-top:10px;font-size:.9rem;color:var(--ink-2);line-height:1.45}
+
+/* ============ reviews ============ */
+.stats{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-bottom:clamp(30px,3.6vw,44px)}
+@media (max-width:620px){.stats{grid-template-columns:1fr}}
+.stat{padding:20px 22px;border-radius:var(--r);text-align:center}
+.stat .n{font-family:var(--display);font-size:2.05rem;line-height:1.1;
+  background:linear-gradient(98deg,#0B5F4F 0%,#6E6A38 52%,#A34428 100%);color:var(--foam-deep);
+  -webkit-background-clip:text;background-clip:text}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .stat .n{-webkit-text-fill-color:transparent}
+}
+.stat .l{margin-top:4px;font-size:.83rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3)}
+
+/* reviews: 2 columns on desktop, 1 on mobile */
+.reviews{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:820px){.reviews{grid-template-columns:1fr}}
+.review{padding:26px 28px;border-radius:var(--r-lg);position:relative;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.review:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.review .qm{font-family:var(--display);font-size:3rem;line-height:.7;display:block;margin-bottom:10px;
+  background:linear-gradient(98deg,#0B5F4F,#A34428);color:var(--foam-deep);
+  -webkit-background-clip:text;background-clip:text}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .review .qm{-webkit-text-fill-color:transparent}
+}
+.review p{color:var(--ink-2);font-size:1rem}
+.review .who{margin-top:16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.review .who .nm{font-weight:700;color:var(--ink);font-size:.96rem}
+.review .who .st{color:var(--coral);letter-spacing:.1em;font-size:.85rem}
+.review .who .src{font-size:.8rem;color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){.review{transition:none}.review:hover{transform:none}}
+
+/* ============ visit ============ */
+.visit-grid{display:grid;gap:clamp(20px,2.8vw,30px);grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:start}
+@media (max-width:900px){.visit-grid{grid-template-columns:1fr}}
+.visit-card{padding:clamp(24px,3vw,34px);border-radius:var(--r-lg)}
+.visit-card h3{font-size:1.5rem}
+.visit-card .addr{margin-top:12px;font-size:1.06rem;color:var(--ink-2);font-style:normal;line-height:1.5}
+.visit-card .note{margin-top:14px;font-size:.96rem;color:var(--ink-2)}
+.maplink{margin-top:16px;display:inline-flex;align-items:center;gap:8px;min-height:46px;line-height:1.4;
+  font-weight:700;text-decoration:none;color:var(--foam-text)}
+.maplink svg{width:18px;height:18px;fill:currentColor}
+.maplink:hover{text-decoration:underline}
+.hours{margin-top:14px}
+.hours .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;font-size:1rem;
+  border-bottom:1px solid var(--line-2)}
+.hours .row:last-child{border-bottom:0}
+.hours .d{color:var(--ink);font-weight:600}
+.hours .t{color:var(--ink-2);text-align:right}
+.visit-actions{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* ============ closing CTA ============ */
+.cta-panel{padding:clamp(34px,5vw,64px) clamp(22px,4vw,54px);border-radius:var(--r-lg);text-align:center;
+  background:linear-gradient(140deg,rgba(255,255,255,.86) 0%,rgba(228,241,234,.86) 52%,rgba(242,233,214,.86) 100%);
+  border:1px solid var(--line);box-shadow:var(--shadow-lg);
+  backdrop-filter:blur(10px) saturate(140%);-webkit-backdrop-filter:blur(10px) saturate(140%)}
+.cta-panel h2{font-size:clamp(1.9rem,4.4vw,2.9rem)}
+.cta-panel p{margin:14px auto 0;max-width:540px;color:var(--ink-2)}
+.cta-actions{margin-top:26px;display:flex;flex-wrap:wrap;gap:13px;justify-content:center}
+
+/* ============ footer ============ */
+.site-footer{position:relative;z-index:1;margin-top:clamp(56px,7vw,90px);
+  border-top:1px solid var(--line-2);background:rgba(242,233,214,.72);
+  padding-top:38px;padding-bottom:38px;padding-left:0;padding-right:0}
+.foot-grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.foot h4{font-family:var(--display);font-weight:400;font-size:1.16rem;margin:0 0 8px;color:var(--ink)}
+.foot p,.foot li{font-size:.94rem;color:var(--ink-2);margin:0 0 5px}
+.foot a{color:var(--foam-text);text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot-bar{margin-top:30px;padding-top:18px;border-top:1px solid var(--line-2);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;
+  font-size:.86rem;color:var(--ink-3)}
+
+/* ============ reveals (JS-gated) ============ */
+.js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+.js .reveal.d1{transition-delay:.1s}
+.js .reveal.d2{transition-delay:.2s}
+.js .reveal.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal{opacity:1;transform:none;filter:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-in">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">G</span>
+      <span class="brand-txt">
+        <span class="brand-name">Getaway Nails Spa</span>
+        <span class="brand-sub">Englewood, Florida</span>
+      </span>
+    </a>
+    <a class="header-cta" href="tel:+19418308021" aria-label="Call Getaway Nails Spa at (941) 830-8021">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+      <span class="lbl">(941) 830-8021</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-body">
+        <span class="eyebrow reveal"><span class="dot"></span> Nail spa &middot; Englewood, FL</span>
+        <h1 class="reveal">A little getaway <span class="grad">on Placida Road</span></h1>
+        <p class="hero-lede reveal d1">Ricki&rsquo;s nail spa in Englewood, where the reviews talk about the calm as much as the color &mdash; soothing music, a spotless room, and 4.9 stars from 92 Google reviews.</p>
+        <div class="hero-actions reveal d2">
+          <a class="btn btn-primary" href="tel:+19418308021">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+            Call (941) 830-8021
+          </a>
+          <a class="btn btn-ghost" href="sms:+19418308021">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+            Text the spa
+          </a>
+        </div>
+        <div class="hero-chip reveal d3">
+          <span class="num">4.9</span>
+          <span>
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="meta">92 Google reviews<br>Getaway Nails Spa</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-strip">
+        <div class="shot s1 fp-palm reveal">
+          <img src="img/nails-palm-sunset-milky.jpg" width="900" height="1200" loading="lazy"
+               alt="Milky white coffin nails with two accent nails showing a palm-tree sunset design, held beside a bottle of gel polish.">
+        </div>
+        <div class="shot s2 fp-wave reveal d1">
+          <img src="img/nails-seafoam-wave-ombre.jpg" width="900" height="1200" fetchpriority="high"
+               alt="Square nails in a lime-to-seafoam ombr&eacute;, one with a silver glitter star and one with a white wave design.">
+        </div>
+        <div class="shot s3 fp-daisy reveal d2">
+          <img src="img/nails-red-white-blue-daisies.jpg" width="900" height="1200" loading="lazy"
+               alt="Long coffin nails in red, white and blue with small daisy designs on every tip.">
+        </div>
+      </div>
+
+      <div class="facts">
+        <div class="fact glass reveal">
+          <div class="k">Open Tuesday to Sunday</div>
+          <div class="v">Closed Mondays. Sunday is a shorter day &mdash; 9 to 3.</div>
+        </div>
+        <div class="fact glass reveal d1">
+          <div class="k">Spotless, every review</div>
+          <div class="v">Extremely clean in one review, always spotless in another. It comes up constantly.</div>
+        </div>
+        <div class="fact glass reveal d2">
+          <div class="k">Soothing music</div>
+          <div class="v">One client writes that the music and the scent give the room a sense of peace.</div>
+        </div>
+        <div class="fact glass reveal d3">
+          <div class="k">Nail art, not just color</div>
+          <div class="v">Palms, waves, daisies, shamrocks &mdash; the sets on this page run well past a single shade.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= THE GETAWAY ================= -->
+  <section class="sec sec-tint">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span> The getaway</span>
+        <h2>The part you can&rsquo;t <span class="grad">photograph</span></h2>
+        <p>Getaway is in the name, and it is the thing clients keep describing &mdash; the room, the music, the calm on the way out.</p>
+      </div>
+
+      <div class="escape-grid">
+        <div class="escape-media reveal">
+          <img src="img/salon-pedicure-room.jpg" width="630" height="1390" loading="lazy"
+               alt="Inside Getaway Nails Spa: a row of cream quilted pedicure chairs, a snake plant, shelves of supplies and a clean tile floor.">
+        </div>
+        <div class="escape-list">
+          <div class="escape-card glass reveal">
+            <h3>A sense of peace</h3>
+            <p>&ldquo;They play soothing music and the smells invoke a sense of peace,&rdquo; one client writes. Very relaxing is where she lands on the atmosphere.</p>
+          </div>
+          <div class="escape-card glass reveal d1">
+            <h3>Extremely clean</h3>
+            <p>Cleanliness is the note that repeats most across the reviews &mdash; extremely clean in one, always spotless and welcoming in another.</p>
+          </div>
+          <div class="escape-card glass reveal d2">
+            <h3>You are not left waiting</h3>
+            <p>&ldquo;I never have to wait,&rdquo; writes one regular, who describes the work as flawless every single time.</p>
+          </div>
+          <div class="escape-card glass reveal d3">
+            <h3>Found by word of mouth</h3>
+            <p>One client moved down from New York, asked around, and found this salon recommended on Facebook in her area. She has been coming ever since &mdash; and brings her daughter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Recent work</span>
+        <h2>Sets that leave <span class="grad">Suite F</span></h2>
+        <p>Every photo on this page is the spa&rsquo;s own, straight from its Google Business Profile.</p>
+      </div>
+
+      <div class="gal">
+        <figure class="reveal">
+          <div class="shot fp-feet">
+            <img src="img/nails-pink-french-baby-feet.jpg" width="1200" height="900" loading="lazy"
+                 alt="Square nails with bright pink French tips and two accent nails showing small blue baby footprints.">
+          </div>
+          <figcaption>Pink French tips with small blue baby footprints.</figcaption>
+        </figure>
+        <figure class="reveal d1">
+          <div class="shot">
+            <img src="img/nails-burgundy-cat-eye.jpg" width="900" height="1200" loading="lazy"
+                 alt="Oval nails in a deep burgundy cat-eye gel, each with a bright band of light running across it.">
+          </div>
+          <figcaption>Deep burgundy cat-eye gel with a moving band of light.</figcaption>
+        </figure>
+        <figure class="reveal d2">
+          <div class="shot">
+            <img src="img/nails-emerald-gold-shamrock.jpg" width="1200" height="900" loading="lazy"
+                 alt="Short square nails in emerald green and black with gold foil detail and a glittered shamrock accent nail.">
+          </div>
+          <figcaption>Emerald and black with gold foil and a shamrock accent.</figcaption>
+        </figure>
+        <figure class="reveal d3">
+          <div class="shot">
+            <img src="img/nails-pink-shimmer-swirl.jpg" width="900" height="1200" loading="lazy"
+                 alt="Almond nails in a pink shimmer with a white and silver swirl on the accent nail.">
+          </div>
+          <figcaption>Pink shimmer almond nails with a white and silver swirl.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="sec sec-tint">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Google reviews</span>
+        <h2>4.9 stars, <span class="grad">92 reviews</span></h2>
+        <p>Straight from the spa&rsquo;s Google Business Profile, quoted as written.</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat glass reveal"><div class="n">4.9</div><div class="l">Average rating</div></div>
+        <div class="stat glass reveal d1"><div class="n">92</div><div class="l">Google reviews</div></div>
+        <div class="stat glass reveal d2"><div class="n">6</div><div class="l">Days a week</div></div>
+      </div>
+
+      <div class="reviews">
+        <div class="review glass reveal">
+          <span class="qm" aria-hidden="true">&ldquo;</span>
+          <p>Moved from NY and needed a new nail tech. Getaway Nails was recommended on Facebook in my area and the reviews spoke highly of the salon&rsquo;s cleanliness and friendly skilled staff. I&rsquo;m glad I listened. I&rsquo;ve been a client of Ricki (along with also bringing my daughter often) since May 2025. I visit for a UV gel fill every 2-3 weeks and I always leave happy with my nails. My daughter loves getting a gel manicure and the other nail techs, who are just as lovely, always accommodate her requests for designs. Highly recommend!</p>
+          <div class="who"><span class="nm">Nicole K.</span><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="src">Google review</span></div>
+        </div>
+        <div class="review glass reveal d1">
+          <span class="qm" aria-hidden="true">&ldquo;</span>
+          <p>I truly love how my nails and pedicure look and feel. Everyone who works here is really nice. The store is extremely clean. Was very impressed with atmosphere&hellip;it is very relaxing. They play soothing music and the smells invoke a sense of peace. I highly recommend this nail spa.</p>
+          <div class="who"><span class="nm">Gina G.</span><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="src">Google review</span></div>
+        </div>
+        <div class="review glass reveal">
+          <span class="qm" aria-hidden="true">&ldquo;</span>
+          <p>Getaway Nail Spa is absolutely amazing! Ricki and team are friendly, professional, and incredibly talented. I never have to wait, and the workspace is always spotless and welcoming. The quality of their work is flawless every single time. If you&rsquo;re looking for a clean, relaxing nail spa with top-tier service, this is the place. Highly recommend!</p>
+          <div class="who"><span class="nm">Laura M.</span><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="src">Google review</span></div>
+        </div>
+        <div class="review glass reveal d1">
+          <span class="qm" aria-hidden="true">&ldquo;</span>
+          <p>Best pedicure and gel pedi! Best mani, dip and both mani pedi were so gentle. Owner has a fantastic and welcoming personality. Prices are good. Cute salon. Will go back next time!</p>
+          <div class="who"><span class="nm">Melissa S.</span><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="src">Google review</span></div>
+        </div>
+        <div class="review glass reveal">
+          <span class="qm" aria-hidden="true">&ldquo;</span>
+          <p>Always an amazing experience! Everyone is so friendly you never feel like you&rsquo;re asking for to much. Ricky does absolutely beautiful nails and I&rsquo;m never left disappointed!</p>
+          <div class="who"><span class="nm">Mia G.</span><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="src">Google review</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VISIT ================= -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Visit</span>
+        <h2>Find the spa <span class="grad">on Placida Road</span></h2>
+        <p>Suite F at 4680 Placida Road, in Englewood.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-card glass reveal">
+          <h3>Getaway Nails Spa</h3>
+          <address class="addr">4680 Placida Rd, Ste F<br>Englewood, FL 34224</address>
+          <p class="note">Call or text ahead for gel, dip, a fill, a pedicure, or a set with nail art &mdash; and say what you have in mind.</p>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Getaway+Nails+Spa+4680+Placida+Rd+Ste+F+Englewood+FL+34224" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            Open in Google Maps
+          </a>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="tel:+19418308021">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+              Call (941) 830-8021
+            </a>
+            <a class="btn btn-ghost" href="sms:+19418308021">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+              Text the spa
+            </a>
+          </div>
+        </div>
+
+        <div class="visit-card glass reveal d1">
+          <h3>Hours</h3>
+          <div class="hours">
+            <div class="row"><span class="d">Monday</span><span class="t">Closed</span></div>
+            <div class="row"><span class="d">Tuesday</span><span class="t">9:00 AM &ndash; 4:30 PM</span></div>
+            <div class="row"><span class="d">Wednesday</span><span class="t">9:00 AM &ndash; 4:30 PM</span></div>
+            <div class="row"><span class="d">Thursday</span><span class="t">9:00 AM &ndash; 4:30 PM</span></div>
+            <div class="row"><span class="d">Friday</span><span class="t">9:00 AM &ndash; 4:30 PM</span></div>
+            <div class="row"><span class="d">Saturday</span><span class="t">9:00 AM &ndash; 4:30 PM</span></div>
+            <div class="row"><span class="d">Sunday</span><span class="t">9:00 AM &ndash; 3:00 PM</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CLOSING CTA ================= -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-panel reveal">
+        <h2>Ready for your <span class="grad">getaway</span>?</h2>
+        <p>Call or text the spa with the shape, the shade, or a photo of the set you have in mind &mdash; and Ricki and the team will take it from there.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="tel:+19418308021">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+            Call (941) 830-8021
+          </a>
+          <a class="btn btn-ghost" href="sms:+19418308021">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+            Text the spa
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <h4>Getaway Nails Spa</h4>
+        <p>Nail spa in Englewood, Florida.</p>
+        <p>4.9 &#9733; from 92 Google reviews.</p>
+      </div>
+      <div class="foot">
+        <h4>Visit</h4>
+        <p>4680 Placida Rd, Ste F<br>Englewood, FL 34224</p>
+      </div>
+      <div class="foot">
+        <h4>Hours</h4>
+        <p>Tuesday &ndash; Saturday<br>9:00 AM &ndash; 4:30 PM</p>
+        <p>Sunday: 9:00 AM &ndash; 3:00 PM</p>
+        <p>Monday: Closed</p>
+      </div>
+      <div class="foot">
+        <h4>Contact</h4>
+        <p><a href="tel:+19418308021">(941) 830-8021</a></p>
+        <p><a href="sms:+19418308021">Text the spa</a></p>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>&copy; Getaway Nails Spa, Englewood, FL</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  "name": "Getaway Nails Spa",
+  "url": "https://wilsoninnovations.net/getaway-nails-spa/",
+  "image": "https://wilsoninnovations.net/getaway-nails-spa/img/og-getaway-nails-spa.jpg",
+  "telephone": "+1-941-830-8021",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4680 Placida Rd Ste F",
+    "addressLocality": "Englewood",
+    "addressRegion": "FL",
+    "postalCode": "34224",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "09:00",
+      "closes": "16:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Sunday"],
+      "opens": "09:00",
+      "closes": "15:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "92"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if(!els.length) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce || !('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px 12% 0px' });
+  els.forEach(function(el){ io.observe(el); });
+
+  // momentum-scroll safety sweep
+  function sweep(){
+    var h = window.innerHeight;
+    els.forEach(function(el){
+      if(el.classList.contains('in')) return;
+      var r = el.getBoundingClientRect();
+      if(r.top < h * 1.1){ el.classList.add('in'); io.unobserve(el); }
+    });
+  }
+  window.addEventListener('load', sweep);
+  window.addEventListener('scroll', function(){
+    clearTimeout(window.__sweepT);
+    window.__sweepT = setTimeout(sweep, 140);
+  }, { passive:true });
+  sweep();
+})();
+</script>
+
+</body>
+</html>
